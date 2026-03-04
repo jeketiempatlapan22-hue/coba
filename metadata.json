@@ -1,0 +1,5 @@
+{
+  "name": "RealTimeStream",
+  "description": "A real-time streaming platform with admin panel, live chat, and viewer count.",
+  "requestFramePermissions": []
+}
